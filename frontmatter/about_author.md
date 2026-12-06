@@ -31,7 +31,9 @@ Bioinformatics · Computational Biology · Genomics & Metagenomics · Machine Le
 Dr Puvanendran is a bioinformatics researcher and Registered Nurse specialising in multi-omics integration and machine learning for early cancer detection. His dual perspective as a bedside clinician and a computational scientist grounds his conviction that quantitative literacy is not an optional skill for health graduates—it is essential clinical infrastructure.
 
 **Academic Roles**
-* **Lecturer in Public Health**, (De Montfort University & Buckinghamshire New University Validated Programmes), LSST, UK (2025–Present)
+* **Senior Lecturer in Health Science**, Bath Spa Unievrsity, UK (2026–Present)
+* **Instructor in Health Science**, University of the People, USA (2026–Present)
+* **Lecturer in Public Health**, (De Montfort University & Buckinghamshire New University Validated Programmes), LSST, UK (2025–2026)
 * **Associate Lecturer in Bioinformatics**, Birkbeck, University of London, UK (2025–Present)
 * **Lecturer in Bioinformatics**, University of West London, UK (2022–2024)
 
@@ -54,7 +56,6 @@ Cancer Genomics · Oncoinformatics · Multi-Omics Integration · Machine Learnin
 Dr Nualyong is a psychology lecturer and consultant specialising in Cognitive Behavioural Therapy (CBT) and health psychology. Her expertise in emotion efficacy and group therapy interventions provides the crucial bridge between behavioral theory. 
 
 **Academic Roles**
-* **Lecturer in Psychology**, Shinawatra University, Thailand (2026–Present)
 * **Instructor in Business**, University of the People, USA (2025–Present)
 
 **Education**
